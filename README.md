@@ -6,7 +6,7 @@ i love ruby.
 i spend a lot of time reading Scott Pilgrim. probably more than i should.
 
 
-i love Kimi No Na Wa, I Want To Eat Your Pancreas, Weathering With You, Suzume, Snow With With The Red Hair
+i love Kimi No Na Wa, I Want To Eat Your Pancreas, Weathering With You, Suzume, Snow With The Red Hair
 
 right now watching "Serial Experiments Lain"
 
